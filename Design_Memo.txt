@@ -1,0 +1,16 @@
+'''
+Design Memo:
+
+In this program, I am using a linked list structure to manage a waiting list of customers at a ticketing company. 
+The linked list makes it easy to add or remove customers and to view the list of customers waiting.
+
+The list is made up of nodes, each of which stores a customer’s name and a pointer to the next node. 
+When a customer is added to the list, the node is placed either at the beginning or the end. When removing a name, 
+the program searches for a matching name and then removes that node. The list reconnects the nodes to each other.
+The printing function goes through each node and displays the customer’s name.
+
+The head represents the beginning of the waitlist. It is the only permanent position and serves as a 
+reference to the entire chain of nodes. If the head is updated, the list will shift accordingly.
+
+Real engineers might use a custom list like this in situations where flexibility is the priority.
+'''
